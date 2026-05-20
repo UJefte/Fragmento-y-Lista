@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="20dp">
+
+        <ImageButton
+            android:id="@+id/btnBolitaPerro"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/bolita1"
+            android:background="?android:attr/selectableItemBackground"
+            android:layout_margin="5dp"/>
+
+        <ImageButton
+            android:id="@+id/btnBolitaGato"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/bolita2"
+            android:background="?android:attr/selectableItemBackground"
+            android:layout_margin="5dp"/>
+
+        <ImageButton
+            android:id="@+id/btnBolitaVaca"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/bolita3"
+            android:background="?android:attr/selectableItemBackground"
+            android:layout_margin="5dp"/>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imgAnimal"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="16dp"
+        android:visibility="invisible"/>
+
+    <TextView
+        android:id="@+id/txtDescripcion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        android:textColor="#333333"
+        android:padding="10dp"/>
+
+</LinearLayout>

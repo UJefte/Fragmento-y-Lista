@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lista Animales y Juegos</string>
+    <string name="uno">Gato</string>
+    <string name="dos">Perro</string>
+    <string name="tres">Vaca</string>
+    <string name="cuatro">Bolita</string>
+    <string name="cinco">Mario</string>
+</resources>
